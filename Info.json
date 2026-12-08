@@ -1,0 +1,24 @@
+{
+  "LastRelease": null,
+  "LoadInfo": false,
+  "Name": "Jai_HotkeyAdapter",
+  "DisplayName": "Hotkey Adapter | 快捷键连接器",
+  "GameVersion": 1.20,
+  "Version": "1.1",
+  "Desc": "Mod that acts as an adapter/bridge for mods with hotkey(s). This mod provides a bridging interface where functionalities originally triggered by hotkeys could be activated.\r\n\r\n一个能为其他MOD的快捷键功能连接到手游版游戏的MOD，使这些功能有替代管道被激活。",
+  "Author": "Jai",
+  "UIPackage": "UI/Jai_HotkeyAdapter",
+  "ID": "2050710054",
+  "Flag": 0,
+  "Tags": [
+    "Function",
+    "Usability",
+    "Integrated"
+  ],
+  "IncreasedDesc": "Fixed an issue where the game goes into a weird mixed language mode when switching between languages while the mod is downloaded\r\n\r\n修复MOD下载后更换语言时游戏进入中英混语模式的问题",
+  "IsInsideCreat": false,
+  "Previews": null,
+  "Dependencies": null,
+  "Url": "https://github.com/jai-acs/mod-hotkeyadapter",
+  "VersionValue": 101.0
+}
